@@ -2,6 +2,11 @@
   "_poznamka": "Automaticky sestaveno z článků, ke kterým existuje MP3 v audio/.",
   "nejnovejsi": [
     {
+      "t": "Když se tě někdo zeptá, jestli to byl dobrý vztah",
+      "u": "blog/kdyz-se-te-nekdo-zepta-jestli-to-byl-dobry-vztah.html",
+      "a": "audio/kdyz-se-te-nekdo-zepta-jestli-to-byl-dobry-vztah.mp3"
+    },
+    {
       "t": "Když tě písnička vrátí do starého pokoje",
       "u": "blog/kdyz-te-pisnicka-vrati-do-stareho-pokoje.html",
       "a": "audio/kdyz-te-pisnicka-vrati-do-stareho-pokoje.mp3"
@@ -25,11 +30,6 @@
       "t": "Co na společných fotkách není vidět",
       "u": "blog/co-na-spolecnych-fotkach-neni.html",
       "a": "audio/co-na-spolecnych-fotkach-neni.mp3"
-    },
-    {
-      "t": "Když ti vyskočí společná fotka",
-      "u": "blog/kdyz-ti-vyskoci-spolecna-fotka.html",
-      "a": "audio/kdyz-ti-vyskoci-spolecna-fotka.mp3"
     }
   ],
   "na-noc": [
