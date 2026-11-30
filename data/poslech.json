@@ -2,6 +2,11 @@
   "_poznamka": "Automaticky sestaveno z článků, ke kterým existuje MP3 v audio/.",
   "nejnovejsi": [
     {
+      "t": "Když se rozbrečíš až po návštěvě",
+      "u": "blog/kdyz-se-rozbrecis-az-po-navsteve.html",
+      "a": "audio/kdyz-se-rozbrecis-az-po-navsteve.mp3"
+    },
+    {
       "t": "Když se tě někdo zeptá, jestli to byl dobrý vztah",
       "u": "blog/kdyz-se-te-nekdo-zepta-jestli-to-byl-dobry-vztah.html",
       "a": "audio/kdyz-se-te-nekdo-zepta-jestli-to-byl-dobry-vztah.mp3"
@@ -25,11 +30,6 @@
       "t": "Když si říkáš, že jsi měl vydržet déle",
       "u": "blog/kdyz-si-rikas-ze-jsi-mel-vydrzet-dele.html",
       "a": "audio/kdyz-si-rikas-ze-jsi-mel-vydrzet-dele.mp3"
-    },
-    {
-      "t": "Co na společných fotkách není vidět",
-      "u": "blog/co-na-spolecnych-fotkach-neni.html",
-      "a": "audio/co-na-spolecnych-fotkach-neni.mp3"
     }
   ],
   "na-noc": [
