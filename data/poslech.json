@@ -2,6 +2,11 @@
   "_poznamka": "Automaticky sestaveno z článků, ke kterým existuje MP3 v audio/.",
   "nejnovejsi": [
     {
+      "t": "Když tě rozčílí fotka, na které se druhý směje",
+      "u": "blog/kdyz-te-rozcili-fotka-na-ktere-se-druhy-smeje.html",
+      "a": "audio/kdyz-te-rozcili-fotka-na-ktere-se-druhy-smeje.mp3"
+    },
+    {
       "t": "Když se rozbrečíš až po návštěvě",
       "u": "blog/kdyz-se-rozbrecis-az-po-navsteve.html",
       "a": "audio/kdyz-se-rozbrecis-az-po-navsteve.mp3"
@@ -25,11 +30,6 @@
       "t": "Když si říkáš, že teď už by to vyšlo",
       "u": "blog/kdyz-si-rikas-ze-ted-uz-by-to-vyslo.html",
       "a": "audio/kdyz-si-rikas-ze-ted-uz-by-to-vyslo.mp3"
-    },
-    {
-      "t": "Když si říkáš, že jsi měl vydržet déle",
-      "u": "blog/kdyz-si-rikas-ze-jsi-mel-vydrzet-dele.html",
-      "a": "audio/kdyz-si-rikas-ze-jsi-mel-vydrzet-dele.mp3"
     }
   ],
   "na-noc": [
