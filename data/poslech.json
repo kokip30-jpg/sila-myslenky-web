@@ -2,6 +2,11 @@
   "_poznamka": "Automaticky sestaveno z článků, ke kterým existuje MP3 v audio/.",
   "nejnovejsi": [
     {
+      "t": "Když si vyčítáš, že jsi tenkrát mlčel",
+      "u": "blog/kdyz-si-vycitas-ze-jsi-tenkrat-mlcel.html",
+      "a": "audio/kdyz-si-vycitas-ze-jsi-tenkrat-mlcel.mp3"
+    },
+    {
       "t": "Když tě rozčílí fotka, na které se druhý směje",
       "u": "blog/kdyz-te-rozcili-fotka-na-ktere-se-druhy-smeje.html",
       "a": "audio/kdyz-te-rozcili-fotka-na-ktere-se-druhy-smeje.mp3"
@@ -25,11 +30,6 @@
       "t": "Když ti chybí něčí hlas cestou domů",
       "u": "blog/kdyz-ti-chybi-neci-hlas-cestou-domu.html",
       "a": "audio/kdyz-ti-chybi-neci-hlas-cestou-domu.mp3"
-    },
-    {
-      "t": "Když si říkáš, že teď už by to vyšlo",
-      "u": "blog/kdyz-si-rikas-ze-ted-uz-by-to-vyslo.html",
-      "a": "audio/kdyz-si-rikas-ze-ted-uz-by-to-vyslo.mp3"
     }
   ],
   "na-noc": [
