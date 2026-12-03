@@ -2,6 +2,11 @@
   "_poznamka": "Automaticky sestaveno z článků, ke kterým existuje MP3 v audio/.",
   "nejnovejsi": [
     {
+      "t": "Když chceš říct všechno v jedné zprávě",
+      "u": "blog/kdyz-chces-rict-vsechno-v-jedne-zprave.html",
+      "a": "audio/kdyz-chces-rict-vsechno-v-jedne-zprave.mp3"
+    },
+    {
       "t": "Když si vyčítáš, že jsi tenkrát mlčel",
       "u": "blog/kdyz-si-vycitas-ze-jsi-tenkrat-mlcel.html",
       "a": "audio/kdyz-si-vycitas-ze-jsi-tenkrat-mlcel.mp3"
@@ -25,11 +30,6 @@
       "t": "Když tě písnička vrátí do starého pokoje",
       "u": "blog/kdyz-te-pisnicka-vrati-do-stareho-pokoje.html",
       "a": "audio/kdyz-te-pisnicka-vrati-do-stareho-pokoje.mp3"
-    },
-    {
-      "t": "Když ti chybí něčí hlas cestou domů",
-      "u": "blog/kdyz-ti-chybi-neci-hlas-cestou-domu.html",
-      "a": "audio/kdyz-ti-chybi-neci-hlas-cestou-domu.mp3"
     }
   ],
   "na-noc": [
