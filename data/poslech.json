@@ -2,6 +2,11 @@
   "_poznamka": "Automaticky sestaveno z článků, ke kterým existuje MP3 v audio/.",
   "nejnovejsi": [
     {
+      "t": "Neděle po rozchodu, když se všechno ztiší",
+      "u": "blog/nedele-po-rozchodu-kdyz-se-vse-ztiisi.html",
+      "a": "audio/nedele-po-rozchodu-kdyz-se-vse-ztiisi.mp3"
+    },
+    {
       "t": "Když se potkáte a nevíte, co říct",
       "u": "blog/kdyz-se-potkate-a-nevite-co-rict.html",
       "a": "audio/kdyz-se-potkate-a-nevite-co-rict.mp3"
@@ -25,11 +30,6 @@
       "t": "Když se rozbrečíš až po návštěvě",
       "u": "blog/kdyz-se-rozbrecis-az-po-navsteve.html",
       "a": "audio/kdyz-se-rozbrecis-az-po-navsteve.mp3"
-    },
-    {
-      "t": "Když se tě někdo zeptá, jestli to byl dobrý vztah",
-      "u": "blog/kdyz-se-te-nekdo-zepta-jestli-to-byl-dobry-vztah.html",
-      "a": "audio/kdyz-se-te-nekdo-zepta-jestli-to-byl-dobry-vztah.mp3"
     }
   ],
   "na-noc": [
