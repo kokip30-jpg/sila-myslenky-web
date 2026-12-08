@@ -7,6 +7,11 @@
       "a": "audio/kdyz-se-bojis-rict-ne-po-rozchodu.mp3"
     },
     {
+      "t": "Po rozchodu zjišťuješ, co je opravdu tvoje",
+      "u": "blog/po-rozchodu-zjistit-co-je-opravdu-tvoje.html",
+      "a": "audio/po-rozchodu-zjistit-co-je-opravdu-tvoje.mp3"
+    },
+    {
       "t": "Neděle po rozchodu, když se všechno ztiší",
       "u": "blog/nedele-po-rozchodu-kdyz-se-vse-ztiisi.html",
       "a": "audio/nedele-po-rozchodu-kdyz-se-vse-ztiisi.mp3"
@@ -25,11 +30,6 @@
       "t": "Když si vyčítáš, že jsi tenkrát mlčel",
       "u": "blog/kdyz-si-vycitas-ze-jsi-tenkrat-mlcel.html",
       "a": "audio/kdyz-si-vycitas-ze-jsi-tenkrat-mlcel.mp3"
-    },
-    {
-      "t": "Když tě rozčílí fotka, na které se druhý směje",
-      "u": "blog/kdyz-te-rozcili-fotka-na-ktere-se-druhy-smeje.html",
-      "a": "audio/kdyz-te-rozcili-fotka-na-ktere-se-druhy-smeje.mp3"
     }
   ],
   "na-noc": [
