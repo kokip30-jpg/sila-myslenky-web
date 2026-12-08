@@ -2,6 +2,11 @@
   "_poznamka": "Automaticky sestaveno z článků, ke kterým existuje MP3 v audio/.",
   "nejnovejsi": [
     {
+      "t": "Když chceš říct ne, ale bojíš se, že budeš zlý",
+      "u": "blog/kdyz-se-bojis-rict-ne-po-rozchodu.html",
+      "a": "audio/kdyz-se-bojis-rict-ne-po-rozchodu.mp3"
+    },
+    {
       "t": "Neděle po rozchodu, když se všechno ztiší",
       "u": "blog/nedele-po-rozchodu-kdyz-se-vse-ztiisi.html",
       "a": "audio/nedele-po-rozchodu-kdyz-se-vse-ztiisi.mp3"
@@ -25,11 +30,6 @@
       "t": "Když tě rozčílí fotka, na které se druhý směje",
       "u": "blog/kdyz-te-rozcili-fotka-na-ktere-se-druhy-smeje.html",
       "a": "audio/kdyz-te-rozcili-fotka-na-ktere-se-druhy-smeje.mp3"
-    },
-    {
-      "t": "Když se rozbrečíš až po návštěvě",
-      "u": "blog/kdyz-se-rozbrecis-az-po-navsteve.html",
-      "a": "audio/kdyz-se-rozbrecis-az-po-navsteve.mp3"
     }
   ],
   "na-noc": [
