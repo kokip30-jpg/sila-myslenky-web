@@ -2,6 +2,11 @@
   "_poznamka": "Automaticky sestaveno z článků, ke kterým existuje MP3 v audio/.",
   "nejnovejsi": [
     {
+      "t": "Když nechceš všem vysvětlovat, proč jste se rozešli",
+      "u": "blog/kdyz-nechces-vysvetlovat-rozchod.html",
+      "a": "audio/kdyz-nechces-vysvetlovat-rozchod.mp3"
+    },
+    {
       "t": "Když chceš říct ne, ale bojíš se, že budeš zlý",
       "u": "blog/kdyz-se-bojis-rict-ne-po-rozchodu.html",
       "a": "audio/kdyz-se-bojis-rict-ne-po-rozchodu.mp3"
@@ -25,11 +30,6 @@
       "t": "Když chceš říct všechno v jedné zprávě",
       "u": "blog/kdyz-chces-rict-vsechno-v-jedne-zprave.html",
       "a": "audio/kdyz-chces-rict-vsechno-v-jedne-zprave.mp3"
-    },
-    {
-      "t": "Když si vyčítáš, že jsi tenkrát mlčel",
-      "u": "blog/kdyz-si-vycitas-ze-jsi-tenkrat-mlcel.html",
-      "a": "audio/kdyz-si-vycitas-ze-jsi-tenkrat-mlcel.mp3"
     }
   ],
   "na-noc": [
