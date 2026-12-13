@@ -2,6 +2,21 @@
   "_poznamka": "Automaticky sestaveno z článků, ke kterým existuje MP3 v audio/.",
   "nejnovejsi": [
     {
+      "t": "Když se učíš věřit vlastnímu úsudku",
+      "u": "blog/kdyz-se-ucis-verit-vlastnimu-usudku.html",
+      "a": "audio/kdyz-se-ucis-verit-vlastnimu-usudku.mp3"
+    },
+    {
+      "t": "Když po nastavení hranice přijde vina",
+      "u": "blog/kdyz-po-hranici-prijde-vina.html",
+      "a": "audio/kdyz-po-hranici-prijde-vina.mp3"
+    },
+    {
+      "t": "Když kompromis znamená, že ustupuješ jen ty",
+      "u": "blog/kdyz-kompromis-znamena-ustupujes-jen-ty.html",
+      "a": "audio/kdyz-kompromis-znamena-ustupujes-jen-ty.mp3"
+    },
+    {
       "t": "Když druhý přeslechne tvoje ne",
       "u": "blog/kdyz-druhe-nepreslechne-tvoje-ne.html",
       "a": "audio/kdyz-druhe-nepreslechne-tvoje-ne.mp3"
@@ -15,21 +30,6 @@
       "t": "Když chceš říct ne, ale bojíš se, že budeš zlý",
       "u": "blog/kdyz-se-bojis-rict-ne-po-rozchodu.html",
       "a": "audio/kdyz-se-bojis-rict-ne-po-rozchodu.mp3"
-    },
-    {
-      "t": "Po rozchodu zjišťuješ, co je opravdu tvoje",
-      "u": "blog/po-rozchodu-zjistit-co-je-opravdu-tvoje.html",
-      "a": "audio/po-rozchodu-zjistit-co-je-opravdu-tvoje.mp3"
-    },
-    {
-      "t": "Neděle po rozchodu, když se všechno ztiší",
-      "u": "blog/nedele-po-rozchodu-kdyz-se-vse-ztiisi.html",
-      "a": "audio/nedele-po-rozchodu-kdyz-se-vse-ztiisi.mp3"
-    },
-    {
-      "t": "Když se potkáte a nevíte, co říct",
-      "u": "blog/kdyz-se-potkate-a-nevite-co-rict.html",
-      "a": "audio/kdyz-se-potkate-a-nevite-co-rict.mp3"
     }
   ],
   "na-noc": [
