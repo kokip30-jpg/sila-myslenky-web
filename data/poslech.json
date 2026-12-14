@@ -2,6 +2,11 @@
   "_poznamka": "Automaticky sestaveno z článků, ke kterým existuje MP3 v audio/.",
   "nejnovejsi": [
     {
+      "t": "Jak si po rozchodu znovu věřit v běžných věcech",
+      "u": "blog/jak-si-po-rozchodu-znovu-verit-v-beznych-vecech.html",
+      "a": "audio/jak-si-po-rozchodu-znovu-verit-v-beznych-vecech.mp3"
+    },
+    {
       "t": "Když se učíš věřit vlastnímu úsudku",
       "u": "blog/kdyz-se-ucis-verit-vlastnimu-usudku.html",
       "a": "audio/kdyz-se-ucis-verit-vlastnimu-usudku.mp3"
@@ -25,11 +30,6 @@
       "t": "Když nechceš všem vysvětlovat, proč jste se rozešli",
       "u": "blog/kdyz-nechces-vysvetlovat-rozchod.html",
       "a": "audio/kdyz-nechces-vysvetlovat-rozchod.mp3"
-    },
-    {
-      "t": "Když chceš říct ne, ale bojíš se, že budeš zlý",
-      "u": "blog/kdyz-se-bojis-rict-ne-po-rozchodu.html",
-      "a": "audio/kdyz-se-bojis-rict-ne-po-rozchodu.mp3"
     }
   ],
   "na-noc": [
